@@ -1,0 +1,17 @@
+# App build ra
+MeoRemote.app/
+*.dSYM/
+.build/
+
+# Không bao giờ đưa lên git: tài khoản, token, log
+config.json
+config.tmp
+*.pid
+*.log
+*.token
+.env*
+.cloudflared/
+cert.pem
+credentials*.json
+
+.DS_Store
